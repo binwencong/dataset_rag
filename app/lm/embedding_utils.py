@@ -16,6 +16,7 @@ def get_bge_m3_ef():
     if _bge_m3_ef is not None:
         logger.debug("BGE-M3模型单例已存在，直接返回实例")
         return _bge_m3_ef
+    # hotfix-test
 
     # 从环境变量加载配置，无配置则使用默认值
     # 本地有可以使用本地地址！ 没有使用 "BAAI/bge-m3" 会自动下载！ 如果云端部署也可以使用url地址！
