@@ -12,6 +12,7 @@ def get_bge_m3_ef():
     """
     global _bge_m3_ef
     # 单例模式：已初始化则直接返回，避免重复加载模型
+    # hotfix
     if _bge_m3_ef is not None:
         logger.debug("BGE-M3模型单例已存在，直接返回实例")
         return _bge_m3_ef
