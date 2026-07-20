@@ -11,6 +11,7 @@ def get_bge_m3_ef():
     :return: 初始化完成的BGEM3EmbeddingFunction实例
     """
     global _bge_m3_ef
+    # babababa
     # 单例模式：已初始化则直接返回，避免重复加载模型
     if _bge_m3_ef is not None:
         logger.debug("BGE-M3模型单例已存在，直接返回实例")
