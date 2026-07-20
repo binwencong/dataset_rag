@@ -1,0 +1,24 @@
+1. 定义state状态
+    第一个节点
+        task_id，当前任务id
+        local_dir：输出存储位置
+        local_file_path：传入位置
+    第二个节点
+        is_pdf_read_enabled：识别是否是PDF
+        is_md_read_enabled：识别是否是Markdown
+        pdf_path：PDF对应文件地址
+        md_path：Markdown对应文件地址
+        file_title：文件名
+    第三个节点：识别图片
+        md_content：存Markdown内容
+        item_name：识别Markdown里面item name
+        chunks；专门存切片chunks
+        embeddings_content：转存向量化结果的
+2. 定义节点
+    入口节点：node_entry.py，检查是pdf还是markdown完成分发的
+    PDF转换节点：node_pdf_to_md.py，将pdf转换为md 
+
+
+3. 定义状态图和边
+
+4. 跑通普通节点和图关系
